@@ -1,0 +1,8 @@
+# This repository lives in the Downloads folder.
+# Ignore everything, then allow only the to-do app's own files.
+*
+!.gitignore
+!README.md
+!todo.html
+!todo-reminder.ps1
+!todo-icon.ico
