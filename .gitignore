@@ -3,6 +3,7 @@
 *
 !.gitignore
 !README.md
+!index.html
 !todo.html
 !todo-reminder.ps1
 !todo-icon.ico

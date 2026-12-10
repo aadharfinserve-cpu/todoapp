@@ -2,10 +2,15 @@
 
 A single-page to-do app that runs in the browser, plus a Windows reminder.
 
+**Live app:** https://aadharfinserve-cpu.github.io/todoapp/
+
+Tasks are saved in the browser of whoever opens it — every visitor has their own private list.
+
 ## Files
 
 | File | What it is |
 |------|------------|
+| `index.html` | Entry page for GitHub Pages; forwards to `todo.html`. |
 | `todo.html` | The app: tasks, due dates, categories, search, checklist, light/dark theme, backup/restore. Tasks are saved in the browser (localStorage). |
 | `todo-reminder.ps1` | Pop-up reminder that opens the app. Run every 2 hours by the Windows Task Scheduler task **To-Do List Reminder**. |
 | `todo-icon.ico` | Icon for the desktop shortcut. |
